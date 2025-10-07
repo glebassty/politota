@@ -1,0 +1,130 @@
+{
+  "Logo": {
+    "title": "Politota"
+  },
+  "Navigation": {
+    "news": "News",
+    "quiz": "Quiz",
+    "results": "Results",
+    "about": "About"
+  },
+
+"Footer": {
+    "copyright": {
+      "title": "© 2024 PolitOTA",
+      "description": "PolitOTA. Political Opinions, Tests ans Analysis"
+    }
+  },
+
+
+  "News": {
+    "headers": {
+      "title": "Main News",
+      "subtitle": "Latest News"
+    }
+  },
+
+    "Quiz": {
+    "header": {
+      "title": "Quiz",
+      "subtitle": "Questions",
+      "time": "Time: 3 minutes"
+    },
+     "buttons": {
+      "send": "Send",
+      "skip": "Clear",
+      "auto": "Auto-complete"
+    },
+    "toast": {
+      "error_message": "Fill in all the answers!",
+
+      "error": "Error"
+    },
+    "slider": {
+      "points": "Score:",
+
+      "no_answer": "No answer"
+    }
+  },
+
+
+    "Results": {
+
+      "title": "Results",
+       "chart": {
+      "label_user": "You",
+
+      "label_person": "Person"
+    }
+    
+  },
+
+  "ConfirmDialog": {
+
+      "title": "Confirmation",
+      "description_ok": "Are you sure you want to send?",
+      "description_cancel": "Are you sure you want to cancel all?",
+      "ok": "Yes",
+      "cancel": "Cancel"
+
+   
+  },
+  
+    "ShareButton": {
+
+      "share": "Share the results",
+       "toast": {
+      "success_message": "The link to the results has been copied!",
+      "error_message": "The link could not be copied",
+       "success": "Success",
+      "error": "Error"
+    }
+    
+   
+  },
+
+    "PersonSelect": {
+
+      "nobody": "Nobody"
+    
+   
+  },
+
+    "Loading": {
+
+      "title": "Loading..."
+    
+   
+  },
+
+
+    "NotFound": {
+
+      "title": "404 – Page not found",
+      "description": "The page you are looking for does not exist",
+      "backButton": "Back"
+    
+   
+  },
+
+  "ErrorPage": {
+    "title": "An error has occurred",
+    "description": "Something went wrong. Try again",
+    "tryAgainButton": "Try again",
+    "backButton": "Back"
+  },
+  "About": {
+    "warning": {
+      "title": "Important!",
+      "text": "The author is not a political expert. Any resemblance to real politicians is coincidental. The author is not responsible for interpretation of results. This project is for entertainment purposes only."
+    },
+    "about": {
+      "title": "About the Project",
+      "text": "This project combines a news site with an interactive quiz. By taking the test, you receive results on key political axes, which are visualized as a chart. Below you can find descriptions of the axes used to calculate your results."
+    }
+  },
+    "LocaleLayout": {
+    "title": "PolitOTA",
+    "description": "PolitOTA. Political Opinions, Tests ans Analysis"
+  }
+}
